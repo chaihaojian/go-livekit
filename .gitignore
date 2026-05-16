@@ -1,0 +1,21 @@
+# binaries
+bin/
+dist/
+build/
+
+# coverage
+*.out
+coverage.out
+
+# IDE
+.idea/
+.vscode/
+
+# env
+.env
+
+# logs
+*.log
+
+# macOS
+.DS_Store
